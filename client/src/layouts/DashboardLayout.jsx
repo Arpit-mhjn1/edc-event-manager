@@ -101,8 +101,13 @@ const DashboardLayout = () => {
         </header>
 
         {/* Dynamic Page Content */}
-        <div className="flex-1 overflow-y-auto p-4 md:p-8 bg-gray-50">
-          <Outlet />
+        <div className="flex-1 overflow-y-auto bg-gray-50 flex flex-col">
+          <div className="p-4 md:p-8 flex-1">
+            <Outlet />
+          </div>
+          <footer className="py-4 text-center text-sm text-gray-400 border-t border-gray-200/60 shrink-0 mt-auto">
+            &copy; {new Date().getFullYear()} Arpit Website & App Studio
+          </footer>
         </div>
       </main>
     </div>

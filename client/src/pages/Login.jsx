@@ -124,6 +124,10 @@ const Login = () => {
           </Link>
         </p>
       </div>
+      
+      <div className="absolute bottom-4 left-0 w-full text-center text-xs text-gray-500 z-10">
+        &copy; {new Date().getFullYear()} Arpit Website & App Studio
+      </div>
     </div>
   );
 };
