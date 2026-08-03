@@ -116,9 +116,9 @@ const Home = () => {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
             
-            <div className="bg-gray-50 rounded-3xl p-10 relative">
-              <Quote className="absolute top-6 left-6 h-12 w-12 text-primary-600/10" />
-              <blockquote className="relative z-10 text-lg text-gray-700 italic leading-relaxed mb-8 pt-4">
+            <div className="bg-gray-50 rounded-3xl p-10">
+              <Quote className="h-10 w-10 text-primary-900 fill-primary-900 mb-6" />
+              <blockquote className="text-lg text-gray-700 italic leading-relaxed mb-8">
                 "Innovation starts with a single step—a willingness to solve a problem and build something new. At EDC, our goal is to provide a launchpad for your creativity. Whether you are coding a new mobile app, training a machine learning model, or conceptualizing a unique service, we are here to support your vision and help you scale it."
               </blockquote>
               <div>
@@ -127,9 +127,9 @@ const Home = () => {
               </div>
             </div>
 
-            <div className="bg-gray-50 rounded-3xl p-10 relative">
-              <Quote className="absolute top-6 left-6 h-12 w-12 text-primary-600/10" />
-              <blockquote className="relative z-10 text-lg text-gray-700 italic leading-relaxed mb-8 pt-4">
+            <div className="bg-gray-50 rounded-3xl p-10">
+              <Quote className="h-10 w-10 text-primary-900 fill-primary-900 mb-6" />
+              <blockquote className="text-lg text-gray-700 italic leading-relaxed mb-8">
                 "The future belongs to those who build it. Every groundbreaking app, platform, or business starts with the courage to solve a single problem. Don't just adapt to the world as it is—create the solutions of tomorrow. Bring your ambition, and let's turn your blueprints into reality."
               </blockquote>
               <div>
