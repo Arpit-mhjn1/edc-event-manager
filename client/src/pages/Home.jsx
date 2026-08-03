@@ -12,7 +12,7 @@ const Home = () => {
           <div className="flex justify-between items-center h-20">
             <div className="flex items-center gap-3">
               <img src={edcLogo} alt="EDC Logo" className="h-10 w-10 object-contain rounded-full shadow-sm" />
-              <span className="font-bold text-xl text-gray-900 tracking-tight">EDC<span className="text-primary-600">.AGC</span></span>
+              <span className="font-bold text-xl text-gray-900 tracking-tight">Entrepreneurship Development Cell<span className="text-primary-600">, AGC</span></span>
             </div>
             <div className="flex items-center gap-4">
               <Link to="/login" className="text-sm font-medium text-gray-600 hover:text-primary-600 transition-colors">Login</Link>
