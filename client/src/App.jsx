@@ -9,8 +9,7 @@ import ManageEvents from './pages/ManageEvents';
 import MyCertificates from './pages/MyCertificates';
 
 import Profile from './pages/Profile';
-
-const Home = () => <Navigate to="/dashboard/events" />;
+import Home from './pages/Home';
 
 const ProtectedRoute = ({ children }) => {
   const { user, loading } = useAuth();
