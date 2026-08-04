@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Outlet, Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
-import { Calendar, Users, LayoutDashboard, LogOut, Award, User, Menu, X } from 'lucide-react';
+import { Calendar, Users, LayoutDashboard, LogOut, Award, User, Menu, X, Home } from 'lucide-react';
 import edcLogo from '../assets/EDC.jpeg';
 
 const DashboardLayout = () => {
@@ -41,6 +41,10 @@ const DashboardLayout = () => {
         </div>
         
         <nav className="flex-1 p-4 space-y-2 overflow-y-auto">
+          <Link to="/" onClick={closeMenu} className="flex items-center space-x-3 p-3 rounded-lg hover:bg-dark-800 transition-colors group text-gray-300 hover:text-white">
+            <Home size={20} className="group-hover:text-primary-400" />
+            <span>Go to Website</span>
+          </Link>
           <Link to="/dashboard" onClick={closeMenu} className="flex items-center space-x-3 p-3 rounded-lg hover:bg-dark-800 transition-colors group text-gray-300 hover:text-white">
             <LayoutDashboard size={20} className="group-hover:text-primary-400" />
             <span>Dashboard</span>
