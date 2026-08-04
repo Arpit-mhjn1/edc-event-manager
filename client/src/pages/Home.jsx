@@ -153,7 +153,7 @@ const Home = () => {
             <div className="flex w-max animate-marquee-ltr gap-4 hover:[animation-play-state:paused]">
               {[...Array(2)].map((_, setIndex) => (
                 <div key={setIndex} className="flex gap-4">
-                  {[...Array(15)].map((_, i) => (
+                  {[...Array(21)].map((_, i) => (
                     <div key={i} className="group relative w-64 h-64 md:w-80 md:h-80 shrink-0 overflow-hidden rounded-2xl bg-gray-100 shadow-md hover:shadow-xl transition-all">
                       <img 
                         src={`/gallery/event-${i + 1}.jpeg`} 

@@ -25,7 +25,7 @@ export default {
         sans: ['Inter', 'sans-serif'],
       },
       animation: {
-        'marquee-ltr': 'marquee-ltr 40s linear infinite',
+        'marquee-ltr': 'marquee-ltr 60s linear infinite',
       },
       keyframes: {
         'marquee-ltr': {
