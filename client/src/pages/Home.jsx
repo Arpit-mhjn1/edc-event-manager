@@ -142,6 +142,31 @@ const Home = () => {
         </div>
       </section>
 
+      {/* Gallery Section */}
+      <section className="py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-4xl font-bold text-gray-900 mb-4 tracking-tight">Gallery</h2>
+          <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-16">
+            A glimpse into the workshops, hackathons, and sessions we've conducted to foster innovation.
+          </p>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+            {[...Array(15)].map((_, i) => (
+              <div key={i} className="group relative aspect-square overflow-hidden rounded-2xl bg-gray-100 shadow-sm hover:shadow-xl transition-all">
+                <img 
+                  src={`/gallery/event-${i + 1}.jpeg`} 
+                  alt={`EDC Event ${i + 1}`} 
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                  <span className="p-4 text-white font-medium text-sm">Event {i + 1}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Upcoming Events (Dynamic Section) */}
       <section className="py-24 bg-primary-600 text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-black/10" />
