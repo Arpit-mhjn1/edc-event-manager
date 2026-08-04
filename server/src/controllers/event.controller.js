@@ -11,7 +11,7 @@ const createEvent = async (req, res, next) => {
             `INSERT INTO events 
             (title, description, banner_url, event_type, start_time, end_time, venue, capacity, status, is_paid, fee_amount, bank_details, committee_id) 
             VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13) RETURNING *`,
-            [title, description, banner_url, event_type, start_time, end_time, venue, capacity, status || 'DRAFT', is_paid || false, fee_amount || 0.00, bank_details || null, committee_id]
+            [title, description, banner_url || null, event_type || null, start_time, end_time, venue, capacity, status || 'DRAFT', is_paid || false, fee_amount || 0.00, bank_details || null, committee_id]
         );
 
         res.status(201).json({
