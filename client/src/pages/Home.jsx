@@ -25,25 +25,32 @@ const Home = () => {
       </nav>
 
       {/* Hero Section */}
-      <div className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-primary-600/5 via-transparent to-green-100/40 -z-10" />
-        <div className="absolute top-0 right-0 -translate-y-12 translate-x-1/3 w-[800px] h-[800px] bg-primary-600/5 rounded-full blur-3xl -z-10" />
+      <div 
+        className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-gray-900"
+        style={{
+          backgroundImage: "url('/hero-bg.jpg')",
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundRepeat: 'no-repeat'
+        }}
+      >
+        <div className="absolute inset-0 bg-black/70 -z-10" />
         
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-600/10 text-primary-600 font-semibold text-sm mb-8 animate-fade-in-up">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm text-white font-semibold text-sm mb-8 animate-fade-in-up border border-white/20">
             <Rocket className="h-4 w-4" /> Welcome to the Entrepreneurship Development Cell
           </div>
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold text-gray-900 tracking-tight mb-8 leading-[1.1]">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-tight mb-8 leading-[1.1]">
             Igniting Innovation at <br className="hidden md:block" />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-green-600">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-400 to-green-400">
               Amritsar Group of Colleges
             </span>
           </h1>
-          <p className="mt-4 max-w-2xl text-lg md:text-xl text-gray-600 mx-auto mb-10 leading-relaxed">
+          <p className="mt-4 max-w-2xl text-lg md:text-xl text-gray-200 mx-auto mb-10 leading-relaxed">
             We transform bold ideas into viable startups by providing the resources, mentorship, and network you need to succeed.
           </p>
           <div className="flex justify-center gap-4">
-            <Link to="/register" className="inline-flex items-center justify-center px-8 py-3.5 border border-transparent text-base font-bold rounded-full text-white bg-primary-600 hover:bg-primary-600/90 shadow-xl shadow-primary-600/30 transition-all hover:-translate-y-1 gap-2">
+            <Link to="/register" className="inline-flex items-center justify-center px-8 py-3.5 border border-transparent text-base font-bold rounded-full text-white bg-primary-600 hover:bg-primary-500 shadow-xl shadow-primary-600/30 transition-all hover:-translate-y-1 gap-2">
               Start Your Journey <ArrowRight className="h-5 w-5" />
             </Link>
           </div>
