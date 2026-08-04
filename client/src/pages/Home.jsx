@@ -149,20 +149,26 @@ const Home = () => {
           <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-16">
             A glimpse into the workshops, hackathons, and sessions we've conducted to foster innovation.
           </p>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
-            {[...Array(15)].map((_, i) => (
-              <div key={i} className="group relative aspect-square overflow-hidden rounded-2xl bg-gray-100 shadow-sm hover:shadow-xl transition-all">
-                <img 
-                  src={`/gallery/event-${i + 1}.jpeg`} 
-                  alt={`EDC Event ${i + 1}`} 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                  loading="lazy"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                  <span className="p-4 text-white font-medium text-sm">Event {i + 1}</span>
+          <div className="relative flex overflow-hidden py-4 group/marquee">
+            <div className="flex w-max animate-marquee-ltr gap-4 hover:[animation-play-state:paused]">
+              {[...Array(2)].map((_, setIndex) => (
+                <div key={setIndex} className="flex gap-4">
+                  {[...Array(15)].map((_, i) => (
+                    <div key={i} className="group relative w-64 h-64 md:w-80 md:h-80 shrink-0 overflow-hidden rounded-2xl bg-gray-100 shadow-md hover:shadow-xl transition-all">
+                      <img 
+                        src={`/gallery/event-${i + 1}.jpeg`} 
+                        alt={`EDC Event ${i + 1}`} 
+                        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                        loading="lazy"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                        <span className="p-4 text-white font-medium text-sm">Event {i + 1}</span>
+                      </div>
+                    </div>
+                  ))}
                 </div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         </div>
       </section>

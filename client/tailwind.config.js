@@ -23,6 +23,15 @@ export default {
       },
       fontFamily: {
         sans: ['Inter', 'sans-serif'],
+      },
+      animation: {
+        'marquee-ltr': 'marquee-ltr 40s linear infinite',
+      },
+      keyframes: {
+        'marquee-ltr': {
+          '0%': { transform: 'translateX(-50%)' },
+          '100%': { transform: 'translateX(0)' },
+        },
       }
     },
   },
