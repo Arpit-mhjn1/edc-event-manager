@@ -1,0 +1,15 @@
+[build]
+  # Tell Netlify that the frontend code is inside the "client" folder
+  base = "client"
+  
+  # The command to build the Vite React app
+  command = "npm run build"
+  
+  # The folder where the built files will be located
+  publish = "dist"
+
+# Required for React Router to work (prevents 404s when refreshing pages)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
