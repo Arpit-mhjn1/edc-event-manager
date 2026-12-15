@@ -1,4 +1,6 @@
-# Campus Event Manager (EDC)
+# CampusSync
+
+**CampusSync — Campus Event & EDC Management Portal**
 
 A full-stack web application designed for the Entrepreneurship Development Cell (EDC) to seamlessly manage campus events, student registrations, certificate generation, and payments.
 
