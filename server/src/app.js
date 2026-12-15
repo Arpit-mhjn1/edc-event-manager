@@ -7,10 +7,12 @@ require('dotenv').config();
 // Initialize express app
 const app = express();
 
+const allowedOrigin = (process.env.FRONTEND_URL || 'http://localhost:5173').replace(/\/+$/, '');
+
 // Middleware
 app.use(helmet()); // Security headers
 app.use(cors({
-    origin: process.env.FRONTEND_URL || 'http://localhost:5173',
+    origin: allowedOrigin,
     credentials: true,
 }));
 app.use(express.json()); // Parse JSON bodies

@@ -4,20 +4,18 @@ require('dotenv').config();
 
 const PORT = process.env.PORT || 5000;
 
-const startServer = async () => {
+const verifyDatabaseConnection = async () => {
     try {
-        // Test database connection before starting the server
         const client = await pool.connect();
         console.log('📦 Connected to PostgreSQL database successfully.');
         client.release();
-
-        app.listen(PORT, () => {
-            console.log(`🚀 Server is running on port ${PORT}`);
-        });
     } catch (error) {
-        console.error('❌ Failed to connect to the database:', error.message);
-        process.exit(1);
+        console.error('⚠️ Initial database connection check failed:', error.message);
     }
 };
 
-startServer();
+// Bind the HTTP port immediately so Render port scan succeeds even if the DB is waking from sleep
+app.listen(PORT, '0.0.0.0', () => {
+    console.log(`🚀 Server is running on port ${PORT}`);
+    verifyDatabaseConnection();
+});
