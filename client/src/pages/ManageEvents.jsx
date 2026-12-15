@@ -194,7 +194,7 @@ const ManageEvents = () => {
                     <button onClick={() => handleExport(event.id, event.title)} className="p-2 text-gray-400 hover:text-primary-600 hover:bg-primary-50 rounded-lg transition-colors" title="Download Excel List">
                       <Download size={18} />
                     </button>
-                    <button onClick={() => handleEditClick(event)} className="p-2 text-gray-400 hover:text-indigo-600 hover:bg-indigo-50 rounded-lg transition-colors" title="Edit Event">
+                    <button onClick={() => handleEditClick(event)} className="p-2 text-gray-400 hover:text-primary-600 hover:bg-primary-50 rounded-lg transition-colors" title="Edit Event">
                       <Edit2 size={18} />
                     </button>
                     <button onClick={() => handleDelete(event.id)} className="p-2 text-gray-400 hover:text-red-600 hover:bg-red-50 rounded-lg transition-colors" title="Delete Event">
