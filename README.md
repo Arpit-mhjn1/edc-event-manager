@@ -108,5 +108,8 @@ To change the primary color scheme, edit the `colors.primary` object inside `cli
 ### Event Gallery
 ![Event Gallery](screenshots/gallery-marquee.png)
 
+### Upcoming Events Portal
+![CampusSync Upcoming Events Portal](figures/Screenshot%202026-12-15%20161751.png)
+
 ### Login Page
 ![Login Page](image.png)
