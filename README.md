@@ -102,8 +102,8 @@ To change the primary color scheme, edit the `colors.primary` object inside `cli
 ### Landing Page — Hero Section
 ![CampusSync Landing Page Hero Section](figures/Screenshot%202026-12-15%20161410.png)
 
-### Who We Are & Support Pillars
-![Who We Are and Support Pillars](screenshots/about-and-pillars.png)
+### How We Support Your Journey — Bento Grid
+![CampusSync Support Pillars Bento Grid](figures/Screenshot%202026-12-15%20161431.png)
 
 ### Event Gallery
 ![Event Gallery](screenshots/gallery-marquee.png)
