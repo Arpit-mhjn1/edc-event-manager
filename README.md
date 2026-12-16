@@ -100,7 +100,7 @@ To change the primary color scheme, edit the `colors.primary` object inside `cli
 ## Figures
 
 ### Landing Page — Hero Section
-![Landing Page Hero Section](screenshots/landing-hero.png)
+![CampusSync Landing Page Hero Section](figures/Screenshot%202026-12-15%20161410.png)
 
 ### Who We Are & Support Pillars
 ![Who We Are and Support Pillars](screenshots/about-and-pillars.png)
