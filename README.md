@@ -114,5 +114,8 @@ To change the primary color scheme, edit the `colors.primary` object inside `cli
 ### Manage Events (Admin Dashboard)
 ![CampusSync Manage Events Dashboard](figures/Screenshot%202026-12-15%20161806.png)
 
+### User Profile Page
+![CampusSync User Profile Page](figures/Screenshot%202026-12-15%20161829.png)
+
 ### Login Page
 ![Login Page](image.png)
